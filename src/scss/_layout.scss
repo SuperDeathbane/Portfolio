@@ -1,0 +1,10 @@
+.hero {
+  display: flex;
+  min-height: 80vh;
+  align-items: center;
+  padding: 3rem 8vw;
+  color: #fff;
+  background:
+    linear-gradient(90deg, rgb(0 0 0 / 60%), rgb(0 0 0 / 0%)),
+    url("../images/Hero.png") center / cover no-repeat;
+}

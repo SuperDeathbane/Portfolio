@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>L’Arroseur | Mon portfolio</title>
+    <link rel="stylesheet" href="scss/main.scss" />
+    <link rel="stylesheet" href="https://use.typekit.net/eni5oqm.css" />
+  </head>
+  <body>
+    <include src="components/_header.html"></include>
+
+    <main>
+      <include
+        src="projets/_projets-detail.html"
+        locals='{
+    "projet__titre": "L’Arroseur — 2026",
+    "video__src": "videos/arroseur.mp4",
+    "description_1": "Ce film a été réaliser dans le d’un projet scolaire appelé Read to Reel. Nous avions pour consigne de raconter une histoire sur un personnage qui était amené à filmer avec une caméra 8mm. Nous devions inclure ce que le personnage filmait dans la narration.",
+    "description_2": "Nous avons réalisé le filme à deux et nous avons eu les moyens de filmer avec du materiel externe a l’école, notemment des lentilles anamorphique. ",
+    "description_3": "La pré-production à été faite conjointement mais chaque réalisateur a post-produit sa version dans son coin.",
+    "tache_1": "Réalisateur",
+    "tache_2": "Scénariste",
+    "tache_3": "Monteur",
+    "tache_4": "Acteur"
+  }'
+      ></include>
+    </main>
+
+    <script src="js/main.js" type="module"></script>
+  </body>
+</html>
